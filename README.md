@@ -1,2 +1,2 @@
 # Peliculas hechas por mi:
-[Mi canal de Dailymotion](https://www.dailymotion.com/user/C.A.C.)
+[Mis películas (Click aquí.).](https://www.dailymotion.com/user/C.A.C.)
